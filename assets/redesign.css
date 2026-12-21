@@ -134,6 +134,8 @@ svg{ width:1em; height:1em; }
 .quote-info{ background:#fff; border:1px solid var(--gray-100); border-radius:var(--radius); box-shadow:var(--shadow-sm); padding:24px; }
 .quote-info p{ color:var(--gray-600); }
 .quote-info a[href^="tel"]{ color:var(--primary-dark); }
+.quote-info a[target="_blank"]{ color:var(--primary-dark); text-decoration:underline; }
+.footer-links a[target="_blank"]{ white-space:normal; }
 .quote-form-card{ background:transparent; border:0; border-radius:0; box-shadow:none; padding:0; min-width:0; }
 .quote-iframe-wrap{ width:100%; max-width:100%; min-width:0; overflow:hidden; border-radius:12px; }
 .quote-iframe-wrap iframe{ display:block; width:100%; max-width:100%; min-width:0; height:1680px; border:0; margin:0; background:transparent; }
