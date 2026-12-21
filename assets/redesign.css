@@ -149,3 +149,6 @@ svg{ width:1em; height:1em; }
 @media (max-width:480px){
   .quote-info{ padding:18px; }
 }
+
+/* Keep the full brand name readable in the mobile header */
+@media (max-width:560px){ .brand{ font-size:15px; } }
