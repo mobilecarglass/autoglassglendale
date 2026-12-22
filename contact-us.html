@@ -108,5 +108,6 @@
 </footer>
 
 <script src="assets/redesign.js"></script>
+<script data-quote-resize>(function(){var HEIGHTS=[[220,2040],[230,1990],[240,1956],[250,1925],[270,1890],[280,1872],[290,1839],[300,1806],[330,1786],[345,1762],[400,1721],[420,1705],[440,1686],[480,1652],[520,1634],[580,1617],[600,1602],[620,1584],[760,1567],[761,1013],[Infinity,995]];function quoteFrameHeight(width){for(var i=0;i<HEIGHTS.length;i++){if(width<=HEIGHTS[i][0])return HEIGHTS[i][1];}return HEIGHTS[HEIGHTS.length-1][1];}function initQuoteFrames(){var frames=document.querySelectorAll('.quote-iframe-wrap iframe, .quote-form-wrap iframe');if(!frames.length)return;function size(frame){var width=frame.getBoundingClientRect().width;if(!width)return;var next=quoteFrameHeight(width)+"px";frame.style.setProperty("min-height","0","important");if(frame.style.getPropertyValue("height")!==next||frame.style.getPropertyPriority("height")!=="important")frame.style.setProperty("height",next,"important");}function sizeAll(){frames.forEach(size);}sizeAll();window.addEventListener("load",sizeAll);window.addEventListener("resize",sizeAll);if(window.ResizeObserver){var ro=new ResizeObserver(sizeAll);frames.forEach(function(f){ro.observe(f.parentNode);});}}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",initQuoteFrames);}else{initQuoteFrames();}})();</script>
 </body>
 </html>
